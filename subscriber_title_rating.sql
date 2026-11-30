@@ -15,6 +15,7 @@ CREATE TABLE TITLE (
     Genre VARCHAR2(30) NOT NULL,
     Title_type VARCHAR2(10) NOT NULL,
     PRIMARY KEY (TitleID),
+    UNIQUE (TitleID, TitleType),
     CHECK (Title_type IN ('Movie', 'TV show'))
 );
 
