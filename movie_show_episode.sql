@@ -3,7 +3,7 @@ CREATE TABLE MOVIE (
     Title_type     varchar2(10) default 'Movie' not null,
     runtimeminutes number(4) not null,
     primary key (TitleID),
-    foreign key (TitleID, Title_type) references title(TitleID, Title_type),
+    foreign key (TitleID) references title(TitleID),
     check (Title_type = 'Movie'),
     check (runtimeminutes > 0)
 );
@@ -14,7 +14,7 @@ CREATE TABLE TV_SHOW (
     Title_type      varchar2(10) default 'Show' not null,
     numberofseasons number(3) not null,
     primary key (TitleID),
-    foreign key (TitleID, Title_type) references title(TitleID, Title_type),
+    foreign key (TitleID) references title(TitleID),
     check (Title_type = 'Show'),
     check (numberofseasons > 0)
 );
