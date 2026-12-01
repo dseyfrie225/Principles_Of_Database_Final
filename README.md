@@ -28,4 +28,5 @@ Project Files
 - demo_queries.sql — contains search, retrieval, join, and aggregate queries.
 - Final Chen ER diagram — in the project proposal
 Contributions
+
 Douglas Seyfried worked on the SUBSCRIBER, TITLE, and RATING tables, sample data, testing, and SQL queries. Michael O'Hare worked on the MOVIE, TV_SHOW, and EPISODE tables, sample data, testing, and SQL queries. Both members contributed to the ER diagram, project design, documentation, and presentation.
