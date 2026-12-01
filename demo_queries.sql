@@ -1,5 +1,4 @@
 -- Streaming Service Database Demo Queries
--- These queries only retrieve data; they do not change the tables.
 
 -- 1. Movies that are at least two hours long
 SELECT t.Title_name, t.Genre, t.Release_year, m.runtimeminutes
